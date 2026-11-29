@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/codelightjs/.github/blob/main/SECURITY.md
+    about: Please report security problems privately, not in a public issue.
+  - name: Documentation
+    url: https://github.com/codelightjs/codelight.js/blob/main/docs/README.md
+    about: Guides for the script tag, streaming, React, themes and writing a language.

@@ -1,0 +1,36 @@
+name: Bug report
+description: Code is coloured wrongly, or something broke.
+labels: [bug]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language
+      placeholder: e.g. typescript, python, bash
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: A short code sample
+      description: The smallest sample that shows the problem. Please don't paste secrets or personal data.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong, and what did you expect?
+      description: For example, "the closing quote isn't coloured as a string", or a screenshot.
+    validations:
+      required: true
+  - type: input
+    id: how
+    attributes:
+      label: How you use it
+      placeholder: script tag, npm + bundler, React, streaming with mount()…
+  - type: input
+    id: version
+    attributes:
+      label: codelight.js version
+      placeholder: "1.0.0"

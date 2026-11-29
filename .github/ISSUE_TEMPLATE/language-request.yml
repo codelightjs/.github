@@ -1,0 +1,24 @@
+name: Request a language
+description: A language codelight.js doesn't highlight yet.
+labels: [language]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language
+      placeholder: e.g. Kotlin, Swift, Dockerfile, TOML
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: A realistic sample
+      description: Code you'd actually want highlighted, like an AI assistant would write it.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Where would you use it?
+      description: Optional. Helps decide which languages to add first.
