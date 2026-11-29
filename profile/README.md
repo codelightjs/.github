@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<p align="center"><b>Syntax highlighting that keeps up with live code.</b><br>Each line is highlighted once, when it's finished, and only the line still being written is redrawn. No flicker, no slowdown as the code grows, no dependencies.</p>
+<p align="center"><b>Syntax highlighting that keeps up with live code.</b><br>Very fast and lightweight. Each line is highlighted once, and only the line being written gets updated, so it stays fast even when the code is long. No flicker, no dependencies.</p>
 
 <p align="center">
   <a href="https://codelightjs.github.io/"><b>Live demo</b></a> ·
