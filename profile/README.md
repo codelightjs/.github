@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<p align="center"><b>Syntax highlighting for code that streams in.</b><br>AI chat replies arrive a few characters at a time. codelight.js highlights each line once, when it's finished, and only redraws the line still being written. No flicker, no slowdown, no dependencies.</p>
+<p align="center"><b>Syntax highlighting that keeps up with live code.</b><br>Each line is highlighted once, when it's finished, and only the line still being written is redrawn. No flicker, no slowdown as the code grows, no dependencies.</p>
 
 <p align="center">
   <a href="https://codelightjs.github.io/"><b>Live demo</b></a> ·
@@ -20,7 +20,7 @@
   <a href="https://codelightjs.github.io/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codelightjs/codelight.js/main/assets/streaming-dark.png">
-      <img src="https://raw.githubusercontent.com/codelightjs/codelight.js/main/assets/streaming.png" alt="An AI chat reply streaming in, with a TypeScript code block highlighted line by line as it arrives" width="100%">
+      <img src="https://raw.githubusercontent.com/codelightjs/codelight.js/main/assets/streaming.png" alt="A TypeScript code block being highlighted line by line as it arrives" width="100%">
     </picture>
   </a>
 </p>
@@ -35,7 +35,7 @@
 <script>codelight.highlightAll();</script>
 ```
 
-**For a streaming reply**, write each chunk as it arrives:
+**For live code**, write each chunk as it arrives:
 
 ```js
 const view = codelight.mount(codeElement, { lang: "python" });
@@ -48,8 +48,8 @@ view.write(chunk);
 
 | | |
 |---|---|
-| ⚡ **Built for streaming** | Each token costs one short line of work, however long the code already is. |
-| 🧩 **Half-finished Markdown** | Finds code blocks in a reply that's cut off mid-stream, including unclosed fences. |
+| ⚡ **Keeps up with live code** | Each update costs one short line of work, however long the code already is. |
+| 🧩 **Half-finished Markdown** | Finds code blocks in Markdown that's still arriving, including unclosed fences. |
 | 📦 **8.4 KB, no dependencies** | All 19 languages in one file. |
 | 🌗 **Light and dark themes** | Every colour is a CSS variable and meets WCAG AA contrast. |
 | 🔌 **Works anywhere** | A script tag, any bundler, or React with server rendering. |
