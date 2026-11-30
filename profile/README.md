@@ -50,7 +50,7 @@ view.write(chunk);
 |---|---|
 | ⚡ **Keeps up with live code** | Each update costs one short line of work, however long the code already is. |
 | 🧩 **Half-finished Markdown** | Finds code blocks in Markdown that's still arriving, including unclosed fences. |
-| 📦 **8.4 KB, no dependencies** | All 19 languages in one file. |
+| 📦 **12 KB, no dependencies** | All 27 languages in one file. |
 | 🌗 **Light and dark themes** | Every colour is a CSS variable and meets WCAG AA contrast. |
 | 🔌 **Works anywhere** | A script tag, any bundler, or React with server rendering. |
 
