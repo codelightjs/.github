@@ -32,7 +32,7 @@
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codelight.js@1.x/build/styles/default.min.css">
 <script src="https://cdn.jsdelivr.net/npm/codelight.js@1.x/build/codelight.min.js"></script>
-<script>codelight.highlightAll();</script>
+<script>codelight.lightUp();</script>
 ```
 
 **For live code**, write each chunk as it arrives:
