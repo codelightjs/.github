@@ -30,8 +30,8 @@
 **On any page**, no build step:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codelight.js/build/styles/default.min.css">
-<script src="https://cdn.jsdelivr.net/npm/codelight.js/build/codelight.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codelight.js@1/build/styles/default.min.css">
+<script src="https://cdn.jsdelivr.net/npm/codelight.js@1/build/codelight.min.js"></script>
 <script>codelight.highlightAll();</script>
 ```
 
